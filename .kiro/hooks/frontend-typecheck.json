@@ -1,0 +1,14 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Frontend typecheck on change",
+      "trigger": "PostFileSave",
+      "matcher": "frontend/.*\\.(ts|tsx)$",
+      "action": {
+        "type": "command",
+        "command": "cd frontend && npx tsc --noEmit 2>&1 | tail -20; exit 0"
+      }
+    }
+  ]
+}

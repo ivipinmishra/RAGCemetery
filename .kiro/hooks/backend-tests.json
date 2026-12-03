@@ -1,0 +1,14 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Backend tests on change",
+      "trigger": "PostFileSave",
+      "matcher": "backend/.*\\.py$",
+      "action": {
+        "type": "command",
+        "command": "cd backend && python -m pytest tests -x -q 2>&1 | tail -20; exit 0"
+      }
+    }
+  ]
+}

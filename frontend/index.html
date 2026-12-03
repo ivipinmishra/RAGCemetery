@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RAG Cemetery</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="fog" aria-hidden="true"></div>
+  <a class="skip" href="#main">Skip to content</a>
+  <div id="app">
+    <nav id="nav" aria-label="Main"></nav>
+    <div class="content">
+      <header id="top">
+        <div>
+          <h1>RAG Cemetery</h1>
+          <p class="sub">Knowledge Intelligence &amp; Observability · prototype</p>
+        </div>
+        <input id="gsearch" type="search" placeholder="Search documents…" aria-label="Search documents">
+      </header>
+      <main id="main" tabindex="-1"></main>
+    </div>
+  </div>
+  <aside id="panel" hidden aria-label="Document details"></aside>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="/app.js"></script>
+</body>
+</html>
